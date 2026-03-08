@@ -118,8 +118,8 @@ export default function App() {
       <section className="relative min-h-screen flex items-center pt-32 pb-20">
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop"
-            alt="Luxury Modern Home"
+            src="https://images.unsplash.com/photo-1598284534726-213fc8180cf2?q=80&w=2070&auto=format&fit=crop"
+            alt="Aerial View of Residential Roofs"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
